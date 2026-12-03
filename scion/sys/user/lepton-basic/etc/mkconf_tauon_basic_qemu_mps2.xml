@@ -72,8 +72,8 @@
 </binaries>
 
 <files>
-   <file name=".boot" src_file="sys/user/tauon-basic/etc/qemu-mps2/.boot" dest_path="etc" />
-   <file name=".init" src_file="sys/user/tauon-basic/etc/qemu-mps2/.init" dest_path="etc" />
+   <file name=".boot" src_file="sys/user/lepton-basic/etc/qemu-mps2/.boot" dest_path="etc" />
+   <file name=".init" src_file="sys/user/lepton-basic/etc/qemu-mps2/.init" dest_path="etc" />
 </files>
 
 </mklepton>

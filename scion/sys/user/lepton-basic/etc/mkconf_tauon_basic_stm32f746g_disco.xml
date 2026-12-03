@@ -69,8 +69,8 @@
 </binaries>
 
 <files>
-   <file name=".boot" src_file="sys/user/tauon-basic/etc/stm32f746g-disco/.boot" dest_path="etc" />
-   <file name=".init" src_file="sys/user/tauon-basic/etc/stm32f746g-disco/.init" dest_path="etc" />
+   <file name=".boot" src_file="sys/user/lepton-basic/etc/stm32f746g-disco/.boot" dest_path="etc" />
+   <file name=".init" src_file="sys/user/lepton-basic/etc/stm32f746g-disco/.init" dest_path="etc" />
 </files>
 
 </mklepton>

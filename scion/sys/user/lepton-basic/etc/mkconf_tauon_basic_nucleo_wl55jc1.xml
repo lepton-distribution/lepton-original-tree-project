@@ -58,8 +58,8 @@
 </binaries>
 
 <files>
-   <file name=".boot" src_file="sys/user/tauon-basic/etc/nucleo-wl55jc1/.boot" dest_path="etc" />
-   <file name=".init" src_file="sys/user/tauon-basic/etc/nucleo-wl55jc1/.init" dest_path="etc" />
+   <file name=".boot" src_file="sys/user/lepton-basic/etc/nucleo-wl55jc1/.boot" dest_path="etc" />
+   <file name=".init" src_file="sys/user/lepton-basic/etc/nucleo-wl55jc1/.init" dest_path="etc" />
 </files>
 
 </mklepton>
