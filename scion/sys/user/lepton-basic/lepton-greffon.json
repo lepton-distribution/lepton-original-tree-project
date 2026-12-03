@@ -1,6 +1,6 @@
 {
   "nom": "lepton-basic",
   "type": "projet",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Projet de démonstration de la graine de référence original-tree : XML mklepton des cartes portées, .boot et .init."
 }
